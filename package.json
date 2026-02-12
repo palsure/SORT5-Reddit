@@ -1,0 +1,27 @@
+{
+  "private": true,
+  "name": "sort5-puzzle",
+  "version": "0.0.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "scripts": {
+    "build:game": "vite build",
+    "dev:game": "vite build --watch",
+    "dev": "devvit dev",
+    "docker:dev": "npm run build:game && (npm run dev:game &) && npx serve webroot -l 3000",
+    "upload": "npm run build:game && devvit upload",
+    "build": "npm run build:game && devvit build"
+  },
+  "dependencies": {
+    "@devvit/public-api": "0.12.11",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "serve": "^14.2.4",
+    "typescript": "5.8.3",
+    "vite": "^6.2.0"
+  }
+}
